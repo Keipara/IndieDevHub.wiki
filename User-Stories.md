@@ -36,7 +36,7 @@
    * When I'm on the `/projects` page:
       * I can view and filter for projects to join that are not past their deadline
           * So I can find a projects to join
-   * When I'm on the `/:user_id` page:
+   * When I'm on the `/users/:user_id/projects` page:
       * I can view projects that I own, even if it is past the deadline
           * So I can view all the projects that I own
 
