@@ -17,7 +17,7 @@
 ## 3. Roles
 * Logged in users can view a project's roles
 * Logged in users can create roles on the projects that they own
-* Logged in users can edit the role's data on the servers that they own
+* Logged in users can edit the role's data on the projects that they own
 * Logged in users can delete roles on the projects that they own
 
 
